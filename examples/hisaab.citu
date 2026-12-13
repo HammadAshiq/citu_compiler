@@ -1,0 +1,38 @@
+int32 kul_talba medalo 0;
+
+bahar int32 taaq(int32 n);
+
+int32 juft(int32 n) shuru
+    agar (n = 0) shuru
+        wapas sach;
+    khatam
+    wapas taaq(n - 1);
+khatam
+
+int32 taaq(int32 n) shuru
+    agar (n = 0) shuru
+        wapas jhoot;
+    khatam
+    wapas juft(n - 1);
+khatam
+
+char grade(real marks) shuru
+    agar (marks >= 80.0) shuru
+        wapas 'A';
+    khatam
+    warna agar (marks >= 60.0) shuru
+        wapas 'B';
+    khatam
+    wapas 'F';
+khatam
+
+real ausat(real a[], int32 n) shuru
+    int32 i medalo 0;
+    real jama medalo 0.0;
+    jabtak (i < n) shuru
+        jama medalo jama + a[i];
+        i medalo i + 1;
+    khatam
+    kul_talba medalo n;
+    wapas jama / n;
+khatam

@@ -1,0 +1,42 @@
+pakka int32 MAX medalo 3;
+
+dhancha Talib shuru
+    char naam[20];
+    int32 umar;
+    real marks;
+khatam
+
+bahar int32 kul_talba;
+bahar char grade(real marks);
+bahar real ausat(real a[], int32 n);
+bahar int32 juft(int32 n);
+
+khali markazi() shuru
+    dhancha Talib jamaat[MAX];
+    real sab_marks[MAX];
+    int32 i medalo 0;
+    real avg;
+
+    jabtak (i < MAX) shuru
+        likho << "Talib " << i + 1 << " (naam umar marks): ";
+        parho >> jamaat[i].naam >> jamaat[i].umar >> jamaat[i].marks;
+        sab_marks[i] medalo jamaat[i].marks;
+        i medalo i + 1;
+    khatam
+
+    avg medalo ausat(sab_marks, MAX);
+
+    i medalo 0;
+    jabtak (i < MAX) shuru
+        likho << jamaat[i].naam << ": grade " << grade(jamaat[i].marks);
+        agar (juft(jamaat[i].umar)) shuru
+            likho << ", umar juft\n";
+        khatam
+        warna shuru
+            likho << ", umar taaq\n";
+        khatam
+        i medalo i + 1;
+    khatam
+
+    likho << "Kul talba: " << kul_talba << ", Ausat: " << avg << "\n";
+khatam

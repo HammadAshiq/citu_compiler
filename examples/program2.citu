@@ -1,0 +1,74 @@
+pakka int32 SIZE medalo 6;
+
+int32 factorial(int32 n) shuru
+    agar (n <= 1) shuru
+        wapas 1;
+    khatam
+    wapas n * factorial(n - 1);
+khatam
+
+khali bubbleSort(int32 a[], int32 n) shuru
+    int32 i medalo 0;
+    int32 j;
+    jabtak (i < n - 1) shuru
+        j medalo 0;
+        jabtak (j < n - 1 - i) shuru
+            agar (a[j] > a[j + 1]) shuru
+                int32 temp medalo a[j];
+                a[j] medalo a[j + 1];
+                a[j + 1] medalo temp;
+            khatam
+            j medalo j + 1;
+        khatam
+        i medalo i + 1;
+    khatam
+khatam
+
+int32 dhoondo(int32 a[], int32 n, int32 hadaf) shuru
+    int32 i medalo 0;
+    jabtak (i < n) shuru
+        agar (a[i] = hadaf) shuru
+            wapas i;
+        khatam
+        i medalo i + 1;
+    khatam
+    wapas -1;
+khatam
+
+khali chhaapo(int32 a[], int32 n) shuru
+    int32 i medalo 0;
+    jabtak (i < n) shuru
+        likho << a[i] << " ";
+        i medalo i + 1;
+    khatam
+    likho << "\n";
+khatam
+
+khali markazi() shuru
+    int32 arr[SIZE];
+    int32 i medalo 0;
+    int32 hadaf;
+    int32 jagah;
+
+    likho << SIZE << " numbers likho: ";
+    jabtak (i < SIZE) shuru
+        parho >> arr[i];
+        i medalo i + 1;
+    khatam
+
+    bubbleSort(arr, SIZE);
+    likho << "Sorted: ";
+    chhaapo(arr, SIZE);
+
+    likho << "Kaunsa number dhoondna hai? ";
+    parho >> hadaf;
+    jagah medalo dhoondo(arr, SIZE, hadaf);
+    agar (jagah = -1) shuru
+        likho << "Nahi mila\n";
+    khatam
+    warna shuru
+        likho << "Index " << jagah << " par mila\n";
+    khatam
+
+    likho << SIZE << "! = " << factorial(SIZE) << "\n";
+khatam

@@ -1,0 +1,43 @@
+pakka int32 N medalo 3;
+pakka char C medalo 5;
+
+dhancha P shuru
+    int32 x;
+    int32 x;
+khatam
+
+int32 g medalo N;
+bahar int32 h(int32 a);
+
+int32 h(real a) shuru
+    wapas;
+khatam
+
+khali f(int32 a[]) shuru
+    wapas 1;
+khatam
+
+int32 markazi(int32 z) shuru
+    int32 arr[N];
+    int32 arr2[0];
+    real r medalo 2.5;
+    dhancha P p;
+    dhancha Q q;
+    int32 k medalo y;
+    N medalo 4;
+    arr medalo 1;
+    k medalo r % 2;
+    agar (r) shuru
+        nikal;
+    khatam
+    k medalo f(arr);
+    f(k);
+    h(1, 2);
+    likho << p << arr;
+    parho >> N;
+    k medalo p.z;
+    k medalo arr;
+    k medalo k[1];
+    k medalo k();
+    wapas 0;
+khatam

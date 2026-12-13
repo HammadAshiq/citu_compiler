@@ -1,0 +1,52 @@
+khali markazi() shuru
+    int32 n;
+    int32 i medalo 1;
+    int32 jama medalo 0;
+    uint16 ginti medalo 0;
+    int16 farq medalo -5;
+    real ausat medalo 0.0;
+    char jawab;
+
+    likho << "Koi number likho: ";
+    parho >> n;
+
+    agar (n < 0) shuru
+        likho << n << " manfi hai\n";
+    khatam
+    warna agar (n = 0) shuru
+        likho << "Sifar hai\n";
+    khatam
+    warna shuru
+        int32 murabba medalo n * n;
+        likho << n << " musbat hai, murabba " << murabba << "\n";
+    khatam
+
+    jabtak (i <= n) shuru
+        agar (i > 50) shuru
+            nikal;
+        khatam
+        agar (i % 2 != 0) shuru
+            i medalo i + 1;
+            aage;
+        khatam
+        jama medalo jama + i;
+        ginti medalo ginti + 1;
+        i medalo i + 1;
+    khatam
+
+    agar (ginti > 0) shuru
+        ausat medalo (jama * 1.0) / ginti;
+    khatam
+
+    likho << "Juft numbers: " << ginti << ", jama: " << jama << ", ausat: " << ausat << "\n";
+    likho << "farq + jama = " << farq + jama << "\n";
+
+    likho << "Khatam karein? (h/n): ";
+    parho >> jawab;
+    agar (jawab = 'h' || jawab = 'H') shuru
+        likho << "Allah Hafiz!\n";
+    khatam
+    warna shuru
+        likho << "Theek hai.\n";
+    khatam
+khatam
