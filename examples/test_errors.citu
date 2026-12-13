@@ -1,0 +1,12 @@
+// test_errors.citu - every line below has one lexical error
+khali markazi() shuru
+    int32 x medalo 12ab;
+    char c medalo 'ab';
+    char d medalo '';
+    agar (x & 1) shuru
+        x medalo x | 2;
+    khatam
+    int32 y medalo 5 @ 3;
+    likho << "bad escape \q";
+    likho << "never closed;
+khatam

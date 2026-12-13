@@ -1,0 +1,58 @@
+// test_ok.citu - uses every C_ITU token; the lexer should accept it
+pakka int32 SIZE medalo 5;
+pakka real PI medalo 3.14;
+
+dhancha Talib shuru
+    char naam[20];
+    int32 umar;
+    real marks;
+khatam
+
+bahar int32 kul_talba;
+bahar uint32 jama(int32 a[], int32 n);
+
+int16 chhota medalo -7;
+uint16 bara medalo 65535;
+
+int32 factorial(int32 n) shuru
+    agar (n <= 1) shuru
+        wapas 1;
+    khatam
+    wapas n * factorial(n - 1);
+khatam
+
+khali markazi() shuru
+    int32 arr[SIZE];
+    int32 i medalo 0;
+    dhancha Talib t;
+    char grade medalo 'A';
+    char naya medalo '\n';
+    int32 mila medalo jhoot;
+
+    likho << "Naam aur marks: ";
+    parho >> t.naam >> t.marks;
+
+    jabtak (i < SIZE) shuru
+        arr[i] medalo i * 2 + 1;
+        i medalo i + 1;
+        agar (i % 2 != 0) shuru
+            aage;
+        khatam
+        agar (i >= 4 || i = 3) shuru
+            nikal;
+        khatam
+    khatam
+
+    agar (t.marks > 80.5 && !(t.umar < 18)) shuru
+        mila medalo sach;
+    khatam
+    warna agar (t.marks / 2 >= 30) shuru
+        grade medalo 'B';
+    khatam
+    warna shuru
+        grade medalo '\'';
+    khatam
+
+    likho << "Tab\tQuote\" Backslash\\ Null\0" << grade << naya;
+    likho << "5! = " << factorial(SIZE) << "\n";
+khatam
