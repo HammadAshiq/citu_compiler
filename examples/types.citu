@@ -1,0 +1,55 @@
+pakka real HALF medalo 0.5;
+
+dhancha Point shuru
+    int16 x;
+    char tag;
+    real w;
+khatam
+
+dhancha Point pts[3];
+int32 counter medalo -3;
+uint32 big medalo 4000000000;
+real g medalo 1.25;
+
+real power(real b, int32 e) shuru
+    agar (e = 0) shuru
+        wapas 1;
+    khatam
+    wapas b * power(b, e - 1);
+khatam
+
+khali markazi() shuru
+    int16 s medalo -300;
+    uint16 us medalo 65535;
+    char c medalo 'a';
+    uint32 u medalo big + 500000000;
+    int32 i medalo 0;
+    real r medalo 7 / 2;
+    real q medalo 7.0 / 2;
+
+    likho << s * 2 << " " << us + 1 << " " << c + 1 << " " << c << "\n";
+    likho << u << " " << big > 3000000000 << " " << -7 / 2 << " " << -7 % 2 << "\n";
+    likho << r << " " << q << " " << power(1.5, 3) << " " << g * HALF << "\n";
+    likho << (r < q) << " " << !(r < q) << " " << (sach && jhoot) << " " << (jhoot || 5) << "\n";
+
+    jabtak (i < 3) shuru
+        parho >> pts[i].x >> pts[i].tag >> pts[i].w;
+        i medalo i + 1;
+    khatam
+    i medalo 0;
+    jabtak (sach) shuru
+        i medalo i + 1;
+        agar (i = 2) shuru
+            aage;
+        khatam
+        agar (i > 3) shuru
+            nikal;
+        khatam
+        counter medalo counter + pts[i - 1].x;
+        likho << pts[i - 1].tag << ":" << pts[i - 1].w * 2 << " ";
+    khatam
+    likho << "\ncounter=" << counter << " i=" << i << "\n";
+    c medalo 300;
+    s medalo 3.99;
+    likho << c + 0 << " " << s << "\n";
+khatam
