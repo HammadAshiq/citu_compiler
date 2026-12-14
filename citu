@@ -1,0 +1,33 @@
+#!/bin/bash
+# citu - runs the whole C_ITU compiler
+# Usage: ./citu build file1.citu [file2.citu ...] -o program
+
+dir=$(dirname "$0")
+if [ "$1" != "build" ]; then
+    echo "usage: ./citu build <file.citu> [more files] -o <program>"
+    exit 1
+fi
+shift
+
+out=a.out
+files=()
+while [ $# -gt 0 ]; do
+    if [ "$1" = "-o" ]; then out=$2; shift 2
+    else files+=("$1"); shift
+    fi
+done
+
+syms=()
+for f in "${files[@]}"; do
+    b=$(basename "$f" .citu)
+    "$dir/lexer" "$f" &&
+    "$dir/parser" "outputs/$b.tok" &&
+    "$dir/semantic" "outputs/$b.ast" &&
+    "$dir/tacgen" "outputs/$b.sast" &&
+    "$dir/opt1" "outputs/$b.tac" &&
+    "$dir/asmgen" "outputs/$b.opt.tac" &&
+    "$dir/opt2" "outputs/$b.asm" || exit 1
+    syms+=("outputs/$b.sym")
+done
+
+"$dir/linker" -o "$out" "${syms[@]}"
