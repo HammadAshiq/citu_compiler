@@ -1,0 +1,39 @@
+dhancha Talib shuru
+    int32 roll;
+    char naam[10];
+khatam
+
+char shehar[12];
+dhancha Talib g;
+
+int32 lambai(char s[]) shuru
+    int32 i medalo 0;
+    jabtak (s[i] != '\0') shuru
+        i medalo i + 1;
+    khatam
+    wapas i;
+khatam
+
+khali dikhao(char s[]) shuru
+    likho << "[" << s << "]";
+khatam
+
+int16 chhota(int16 a, char b) shuru
+    wapas a + b;
+khatam
+
+khali markazi() shuru
+    dhancha Talib t;
+    int32 i medalo 5;
+    parho >> t.naam >> shehar >> g.naam;
+    dikhao(t.naam);
+    dikhao(shehar);
+    dikhao(g.naam);
+    likho << " " << lambai(t.naam) << " " << lambai(g.naam) << "\n";
+    agar (i > 0) shuru
+        int32 i medalo 99;
+        likho << "inner " << i;
+    khatam
+    likho << " outer " << i << " " << chhota(-3, 'A') << "\n";
+    likho << "it`s 100% done\n";
+khatam

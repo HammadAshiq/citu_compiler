@@ -133,7 +133,15 @@ string call(Node* n) {
     vector<string> args;
     for (Node* a : n->kids) {
         string at = get(a, "t");
-        if (isArray(at)) args.push_back(address(a).first + " : ptr");
+        if (isArray(at)) {
+            auto [p, off] = address(a);
+            if (off != 0) {
+                string q = temp();
+                emit(q + " = " + p + " + " + to_string(off) + " : ptr");
+                p = q;
+            }
+            args.push_back(p + " : ptr");
+        }
         else args.push_back(gen(a) + " : " + suffix(at));
     }
     for (int i = args.size() - 1; i >= 0; i--) emit("param " + args[i]);

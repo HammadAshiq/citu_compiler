@@ -1,0 +1,46 @@
+pakka int32 N medalo 10;
+int32 fibs[N];
+real total;
+uint16 u;
+
+int32 fib(int32 n) shuru
+    agar (n < 2) shuru
+        wapas n;
+    khatam
+    wapas fib(n - 1) + fib(n - 2);
+khatam
+
+real avg(real a, real b, int32 w) shuru
+    wapas (a * w + b) / (w + 1);
+khatam
+
+int32 max(int32 a, int32 b) shuru
+    agar (a > b) shuru wapas a; khatam
+    wapas b;
+khatam
+
+khali khaali() shuru
+khatam
+
+khali markazi() shuru
+    int32 i medalo 0;
+    jabtak (i < N) shuru
+        fibs[i] medalo fib(i);
+        total medalo total + fibs[i];
+        i medalo i + 1;
+    khatam
+    khaali();
+    likho << fibs[9] << " " << total << " " << max(fib(5), max(3, fib(6))) << "\n";
+    likho << avg(1.5, fib(4), 2) << " " << avg(total, 0, i) << "\n";
+    parho >> u;
+    u medalo u * 2;
+    likho << u << "\n";
+    i medalo 0;
+    jabtak (i < 5 && (fib(i) < 3 || i = 4)) shuru
+        likho << i;
+        i medalo i + 1;
+    khatam
+    jabtak (jhoot) shuru
+    khatam
+    likho << "\n";
+khatam

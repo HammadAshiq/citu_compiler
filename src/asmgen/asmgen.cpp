@@ -412,7 +412,11 @@ int main(int argc, char* argv[]) {
     while (getline(in, line)) {
         if (line.empty() || line[0] == '#') continue;
         vector<string> w = words(line);
-        if (w[0] == ".string") data.push_back(w[1] + ": db `" + line.substr(line.find('"') + 1, line.rfind('"') - line.find('"') - 1) + "`, 0");
+        if (w[0] == ".string") {
+            string text = line.substr(line.find('"') + 1, line.rfind('"') - line.find('"') - 1), safe;
+            for (char c : text) safe += c == '`' ? string("\\`") : string(1, c);
+            data.push_back(w[1] + ": db `" + safe + "`, 0");
+        }
         else if (w[0] == ".extern") externs.push_back(w[1]);
         else if (w[0] == ".global") {
             globals.push_back(w[1]);
