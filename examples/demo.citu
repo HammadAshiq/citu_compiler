@@ -1,0 +1,38 @@
+// demo.citu - small C_ITU program for the viva
+pakka int32 SIZE medalo 5;
+
+dhancha Talib shuru
+    char naam[10];
+    real marks;
+khatam
+
+int32 factorial(int32 n) shuru
+    agar (n <= 1) shuru
+        wapas 1;
+    khatam
+    wapas n * factorial(n - 1);
+khatam
+
+khali markazi() shuru
+    int32 arr[SIZE];
+    int32 i medalo 0;
+    int32 jama medalo 0;
+    dhancha Talib t;
+
+    likho << "Talib ka naam aur marks: ";
+    parho >> t.naam >> t.marks;
+
+    jabtak (i < SIZE) shuru
+        arr[i] medalo factorial(i + 1);
+        jama medalo jama + arr[i];
+        i medalo i + 1;
+    khatam
+
+    agar (t.marks >= 50.0) shuru
+        likho << t.naam << " pass hai\n";
+    khatam
+    warna shuru
+        likho << t.naam << " fail hai\n";
+    khatam
+    likho << "1! se 5! tak ka jama: " << jama << "\n";
+khatam
