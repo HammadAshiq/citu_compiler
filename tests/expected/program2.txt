@@ -1,0 +1,3 @@
+6 numbers likho: Sorted: 1 2 3 5 7 9 
+Kaunsa number dhoondna hai? Index 4 par mila
+6! = 720

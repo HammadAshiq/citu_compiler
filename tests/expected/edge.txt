@@ -1,0 +1,3 @@
+[Hammad][Lahore][Ali] 6 3
+inner 99 outer 5 62
+it`s 100% done
