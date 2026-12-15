@@ -7,3 +7,6 @@ all:
 clean:
 	rm -f $(STAGES)
 	rm -rf outputs
+
+test: all
+	tests/run.sh
