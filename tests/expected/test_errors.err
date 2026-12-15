@@ -1,0 +1,8 @@
+test_errors.citu:3:20: error[lex]: invalid number '12ab'
+test_errors.citu:4:19: error[lex]: char literal must hold exactly one character
+test_errors.citu:5:19: error[lex]: empty char literal
+test_errors.citu:6:13: error[lex]: unexpected character '&'
+test_errors.citu:7:20: error[lex]: unexpected character '|'
+test_errors.citu:9:22: error[lex]: unexpected character '@'
+test_errors.citu:10:27: error[lex]: unknown escape '\q'
+test_errors.citu:11:14: error[lex]: string not closed on the same line

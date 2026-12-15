@@ -1,0 +1,25 @@
+sem_errors.citu:2:21: error[semantic]: value does not fit a pakka char
+sem_errors.citu:6:5: error[semantic]: field 'x' appears twice
+sem_errors.citu:9:16: error[semantic]: a global can only be set to a literal
+sem_errors.citu:12:1: error[semantic]: 'h' does not match its bahar declaration
+sem_errors.citu:13:5: error[semantic]: 'h' must return a value of type int32
+sem_errors.citu:17:5: error[semantic]: 'f' is khali and cannot return a value
+sem_errors.citu:20:1: error[semantic]: markazi must be 'khali markazi()' with no parameters
+sem_errors.citu:22:5: error[semantic]: array size must be positive
+sem_errors.citu:25:5: error[semantic]: unknown type 'Q'
+sem_errors.citu:26:20: error[semantic]: 'y' is not declared
+sem_errors.citu:27:5: error[semantic]: cannot change pakka 'N'
+sem_errors.citu:28:5: error[semantic]: array 'arr' must be indexed here
+sem_errors.citu:29:16: error[semantic]: '%' needs integers
+sem_errors.citu:30:11: error[semantic]: condition must be an integer or char, not real
+sem_errors.citu:31:9: error[semantic]: nikal must be inside jabtak
+sem_errors.citu:33:14: error[semantic]: 'f' is khali and returns no value
+sem_errors.citu:34:7: error[semantic]: argument 1 must be an array of int32
+sem_errors.citu:35:5: error[semantic]: 'h' expects 1 argument(s), got 2
+sem_errors.citu:36:14: error[semantic]: likho can print numbers, chars, strings and char arrays only
+sem_errors.citu:36:19: error[semantic]: likho can print numbers, chars, strings and char arrays only
+sem_errors.citu:37:14: error[semantic]: cannot change pakka 'N'
+sem_errors.citu:38:15: error[semantic]: struct P has no field 'z'
+sem_errors.citu:39:14: error[semantic]: array 'arr' must be indexed here
+sem_errors.citu:40:15: error[semantic]: only an array can be indexed
+sem_errors.citu:41:14: error[semantic]: 'k' is not a function
