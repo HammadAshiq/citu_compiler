@@ -2,11 +2,11 @@
 # citu - runs the whole C_ITU compiler
 # Usage: ./citu build file1.citu [file2.citu ...] -o program
 
+usage() { echo "usage: ./citu build <file.citu> [more files] -o <program>"; }
+
 dir=$(dirname "$0")
-if [ "$1" != "build" ]; then
-    echo "usage: ./citu build <file.citu> [more files] -o <program>"
-    exit 1
-fi
+if [ "$1" = "-h" ] || [ "$1" = "--help" ]; then usage; exit 0; fi
+if [ "$1" != "build" ]; then usage; exit 1; fi
 shift
 
 out=a.out
@@ -15,6 +15,11 @@ while [ $# -gt 0 ]; do
     if [ "$1" = "-o" ]; then out=$2; shift 2
     else files+=("$1"); shift
     fi
+done
+
+if [ ${#files[@]} -eq 0 ]; then usage; exit 1; fi
+for f in "${files[@]}"; do
+    if [ ! -f "$f" ]; then echo "citu: file not found: $f"; exit 1; fi
 done
 
 syms=()
