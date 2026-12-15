@@ -1,0 +1,13 @@
+pakka int32 SIZE medalo 6;
+
+int32 factorial(int32 n) shuru
+    agar (n <= 1) shuru
+        wapas 1;
+    khatam
+    wapas n * factorial(n - 1);
+khatam
+
+khali markazi() shuru
+    int32 r medalo factorial(SIZE);
+    likho << "6! = " << r << "\n";
+khatam
